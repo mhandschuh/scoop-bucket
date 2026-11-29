@@ -1,12 +1,12 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Mercury Helper: lets Mercury on your phone press keys, open apps and type on this PC.",
     "homepage": "https://github.com/mhandschuh/mercury-helper-release",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mhandschuh/mercury-helper-release/releases/download/v0.1.0/mercury-helper-0.1.0-windows.zip",
-            "hash": "f75e00b546489fb2c73287d6fac09fca22e738982ceddc93b8e7187795ade1da"
+            "url": "https://github.com/mhandschuh/mercury-helper-release/releases/download/v0.1.1/mercury-helper-0.1.1-windows.zip",
+            "hash": "e479415d6f20bdad0e194f18487ef5bd55ab4beaf2c69d87be00dd2c91aa332b"
         }
     },
     "bin": "mercury-helper.exe",
