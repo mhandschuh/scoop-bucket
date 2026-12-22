@@ -1,12 +1,12 @@
 {
-    "version": "0.5.1",
+    "version": "0.6.0",
     "description": "Brokkr: the PC's microphone, outputs and per-app sound, for Mercury on your phone.",
     "homepage": "https://github.com/mhandschuh/brokkr-release",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mhandschuh/brokkr-release/releases/download/v0.5.1/brokkr-0.5.1-windows.zip",
-            "hash": "2e9141abb68fdd4001525a4fb1825db8b24cba5613b985e4d59bc02e60b7be4e"
+            "url": "https://github.com/mhandschuh/brokkr-release/releases/download/v0.6.0/brokkr-0.6.0-windows.zip",
+            "hash": "defab098ad9d7d0d6a9a792cdea66b2c59d244a8c97ecd0f9ba01a789c11c569"
         }
     },
     "bin": "brokkr.exe",
